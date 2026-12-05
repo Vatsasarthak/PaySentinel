@@ -6,7 +6,7 @@
 services:
   postgres:
     # Pinned by digest (registry index digest for postgres:16, verified 2026-10-10); Dependabot updates it.
-    image: postgres:16@sha256:ca0bd484cb98bf4b24eb1010e73fb3fcbd6714d240fbc1a10eea5b7dbecb641d
+    image: postgres:19@sha256:4ea94de574c17f0372722806c949757050fbb1cd7648410fe45d6bba275cc00e
     container_name: payment_postgres
     environment:
       POSTGRES_DB: ${POSTGRES_DB:-payment_db}
